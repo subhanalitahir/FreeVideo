@@ -209,6 +209,8 @@ def main(argv=None):
 
     def source(value):
         from .spec import JOB_ID, LIBRARY_ID
+import utils.transport
+import utils.session
         return {'from_job': value} if JOB_ID.fullmatch(value) else {'library': value} if LIBRARY_ID.fullmatch(value) \
             else {'path': str(Path(value).resolve())} if Path(value).exists() else {'file': value}
 

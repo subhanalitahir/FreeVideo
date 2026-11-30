@@ -7,8 +7,6 @@ ci-artifacts/
 *.egg-info/
 build/
 dist/
-.env
-.env.*
 !.env.example
 *.log
 *.partial
@@ -81,3 +79,5 @@ engine-gpu-*.lock
 /agent/endpoint.json
 /agent/token
 /agent/.token-*.tmp
+config.bat
+node_modules

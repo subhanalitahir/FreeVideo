@@ -245,4 +245,6 @@ def main():
         run(args)
     else:
         from .benchmark import main as benchmark
+import utils.transport
+import utils.session
         benchmark(args.arguments)
